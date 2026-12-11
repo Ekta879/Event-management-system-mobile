@@ -41,7 +41,7 @@ class _SignupPageState extends State<SignupPage> {
       return;
     }
 
-    Navigator.pushReplacementNamed(context, '/login');
+    Navigator.pushReplacementNamed(context, '/dashboard');
   }
 
   @override

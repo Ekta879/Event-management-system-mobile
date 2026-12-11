@@ -44,7 +44,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
         currentPage++;
       });
     } else {
-      Navigator.pushReplacementNamed(context, '/signup');
+      Navigator.pushReplacementNamed(context, '/login');
     }
   }
 
@@ -55,7 +55,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
   }
 
   void skipPage() {
-    Navigator.pushReplacementNamed(context, '/signup');
+    Navigator.pushReplacementNamed(context, '/login');
   }
 
   @override
