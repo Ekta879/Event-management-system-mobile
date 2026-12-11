@@ -1,4 +1,4 @@
-# eventify_project
+# Event-management-system-mobile
 
 A new Flutter project.
 
